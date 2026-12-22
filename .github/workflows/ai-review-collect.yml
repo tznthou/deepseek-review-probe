@@ -9,4 +9,26 @@ permissions:
 
 jobs:
   collect:
-    uses: tznthou/deepseek-code-review/.github/workflows/reusable-ai-review-collect.yml@v1
+    uses: tznthou/deepseek-code-review/.github/workflows/reusable-ai-review-collect.yml@v1.7.0
+
+  ex_md:
+    uses: tznthou/deepseek-code-review/.github/workflows/reusable-ai-review-collect.yml@v1.7.0
+    with:
+      artifact-name: probe-ex_md
+      exclude-paths: |
+        **/*.md
+
+  ex_keep:
+    uses: tznthou/deepseek-code-review/.github/workflows/reusable-ai-review-collect.yml@v1.7.0
+    with:
+      artifact-name: probe-ex_keep
+      exclude-paths: |
+        **
+        !README.md
+
+  ex_typo:
+    uses: tznthou/deepseek-code-review/.github/workflows/reusable-ai-review-collect.yml@v1.7.0
+    with:
+      artifact-name: probe-ex_typo
+      exclude-paths: |
+        /docs/**
