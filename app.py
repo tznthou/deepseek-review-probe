@@ -53,3 +53,4 @@ if __name__ == "__main__":
 # regression: v1.5.0 F
 # regression: v1.6.0 phase P
 # regression: v1.6.0 phase F
+# regression: v1.7.0 exclude-paths
